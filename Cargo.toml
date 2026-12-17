@@ -1,0 +1,11 @@
+[package]
+name = "gramata"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "GraMatA"
+license = "MIT"
+repository = "https://github.com/gsv/gramata"
+readme = "README.md"
+
+[dependencies]
